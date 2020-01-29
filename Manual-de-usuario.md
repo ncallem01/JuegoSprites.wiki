@@ -1,0 +1,1 @@
+Este juego consiste en cuidar a tu mascota oso, puedes realizar acciones como darle de comer, recoger sus deposiciones y tirarlas a la basura, ducharle, y además cuenta con un minijuego.
